@@ -1,0 +1,13 @@
+{
+  "integration": {
+    "name": "Exlify",
+    "direction": "inbound",
+    "objects": [
+      "PO",
+      "Supplier"
+    ]
+  },
+  "schedule": {
+    "frequency": "hourly"
+  }
+}

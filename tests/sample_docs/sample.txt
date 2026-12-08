@@ -1,0 +1,3 @@
+Plain text file about EDI 850 inbound purchase orders.
+
+Oracle Database 19c stores the embeddings as BLOB columns. Each chunk keeps its page number. Semantic search ranks chunks with cosine similarity computed in Python. Oracle Database 19c stores the embeddings as BLOB columns. Each chunk keeps its page number. Semantic search ranks chunks with cosine similarity computed in Python. Oracle Database 19c stores the embeddings as BLOB columns. Each chunk keeps its page number. Semantic search ranks chunks with cosine similarity computed in Python. 
